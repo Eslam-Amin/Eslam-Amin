@@ -113,17 +113,6 @@ Backend Developer with **2+ years of experience** designing and scaling producti
 
 ---
 
-### Open Source & Selected Projects
-
-| Project | Summary | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **nestjs-did-you-mean** | Zero-dependency 404 route suggester for NestJS (Express & Fastify) with fuzzy path matching, Swagger/OpenAPI integration, and dual ESM/CJS builds. | NestJS, TypeScript, Express, Fastify | [GitHub](https://github.com/Eslam-Amin/nestjs-did-you-mean) · [npm](https://www.npmjs.com/package/nestjs-did-you-mean) |
-| **express-did-you-mean** | Zero-dependency Express.js middleware that intercepts 404 requests and suggests closest matching routes using fuzzy string similarity. | Node.js, Express, TypeScript | [GitHub](https://github.com/Eslam-Amin/express-did-you-mean) · [npm](https://www.npmjs.com/package/express-did-you-mean) |
-| **go-didyoumean** | Go library providing UTF-8-aware string similarity algorithms (Levenshtein, Jaro-Winkler) and URL path normalization for route/command suggestions. | Go, Algorithms, Unit Testing | [GitHub](https://github.com/eslam-amin/go-didyoumean) · [pkg.go.dev](https://pkg.go.dev/github.com/eslam-amin/go-didyoumean) |
-| **SkyDrop (Go & Node.js)** | Drone delivery management backend built in Node.js (Prisma, PostgreSQL, Jest) and replicated in Go (Gin, GORM, PostgreSQL) to compare stability and performance. | Go, Gin, Node.js, TypeScript, PostgreSQL, Docker | [Go Repo](https://github.com/Eslam-Amin/drone-delivery-backend-golang) · [Node Repo](https://github.com/Eslam-Amin/drone-delivery-backend-node.js) |
-
----
-
 ### Education
 
 **Bachelor's Degree in Computer Science** — *Future Academy, Cairo* (`2018 – 2022`)  
