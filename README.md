@@ -62,6 +62,16 @@ Backend Developer with **2+ years of experience** designing and scaling producti
 
 ### Work Experience
 
+#### **OneFurever** — Backend Developer
+*December 2025 – Present · Remote · Cairo, Egypt*  
+`Node.js` · `Express.js` · `MongoDB` · `Modular Architecture` · `Azure`
+
+- Lead the architectural refactoring of a pet-focused social platform, migrating from flat route handlers to a **Modular Architecture**.
+- Introduced a dedicated **Service Layer** to decouple business logic from controllers, improving maintainability and testability.
+- Optimized core API performance and streamlined data flow across high-traffic endpoints.
+
+--- 
+
 #### **Eveenty** — Mid-Level Backend Developer
 *July 2026 – December 2026 · Remote · Toronto, Canada*  
 `Node.js` · `Express.js` · `TypeScript` · `PostgreSQL` · `TypeORM` · `Redis` · `BullMQ` · `Jest` · `Docker`
@@ -70,16 +80,6 @@ Backend Developer with **2+ years of experience** designing and scaling producti
 - Modeled relational data with **PostgreSQL** and **TypeORM**, optimizing query performance and data integrity.
 - Implemented reliable background job processing and message queues using **Redis** and **BullMQ**.
 - Maintained production reliability through **Jest** test suites and **Docker** containerized deployments.
-
----
-
-#### **OneFurever** — Backend Developer
-*December 2025 – Present · Remote · Cairo, Egypt*  
-`Node.js` · `Express.js` · `MongoDB` · `Modular Architecture` · `Azure`
-
-- Lead the architectural refactoring of a pet-focused social platform, migrating from flat route handlers to a **Modular Architecture**.
-- Introduced a dedicated **Service Layer** to decouple business logic from controllers, improving maintainability and testability.
-- Optimized core API performance and streamlined data flow across high-traffic endpoints.
 
 ---
 
