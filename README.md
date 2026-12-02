@@ -63,13 +63,13 @@ Backend Developer with **2+ years of experience** designing and scaling producti
 ### Work Experience
 
 #### **Eveenty** — Mid-Level Backend Developer
-*July 2026 – Present · Remote · Toronto, Canada*  
+*July 2026 – December 2026 · Remote · Toronto, Canada*  
 `Node.js` · `Express.js` · `TypeScript` · `PostgreSQL` · `TypeORM` · `Redis` · `BullMQ` · `Jest` · `Docker`
 
-- Engineer scalable backend services and asynchronous distributed workflows for event technology solutions.
-- Model relational data with **PostgreSQL** and **TypeORM**, optimizing query performance and data integrity.
-- Implement reliable background job processing and message queues using **Redis** and **BullMQ**.
-- Maintain production reliability through **Jest** test suites and **Docker** containerized deployments.
+- Engineered scalable backend services and asynchronous distributed workflows for event technology solutions.
+- Modeled relational data with **PostgreSQL** and **TypeORM**, optimizing query performance and data integrity.
+- Implemented reliable background job processing and message queues using **Redis** and **BullMQ**.
+- Maintained production reliability through **Jest** test suites and **Docker** containerized deployments.
 
 ---
 
